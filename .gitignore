@@ -1,0 +1,7 @@
+data/
+*.db
+web/dist
+
+# Local notes, not for the repository
+*.docx
+~$*
