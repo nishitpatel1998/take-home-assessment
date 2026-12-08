@@ -403,7 +403,7 @@ func decide(now time.Time, w window, candidates []Candidate, forecastsByLoc map[
 		rec.ConfidenceNote = "Weather forecast did not cover this window; falling back to the historical baseline only."
 	default:
 		rec.ConfidenceNote = fmt.Sprintf(
-			"Based on %d historical days matching this weekday and %s window (dataset spans Nov 2018-Dec 2022, sampled, not continuous). "+
+			"Based on %d historical days matching this weekday and %s window (dataset spans Nov 2018-Sept 2022, sampled, not continuous). "+
 				"Weather multiplier is a heuristic, not fitted to this dataset. No holiday/event data considered.",
 			best.SampleDays, w.Label)
 	}
